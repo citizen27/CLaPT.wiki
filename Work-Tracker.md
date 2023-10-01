@@ -17,3 +17,5 @@
     - Added SecurityGroupAccountManagement.ps1(4728, 4732, 4756)
     - Added UserLockout.ps1 (4740)
     - Rewrote EventLogtamper.ps1 to include System event ID 104
+    - Added LogonTypes.ps1 to parse Event 4624 with additional information
+
